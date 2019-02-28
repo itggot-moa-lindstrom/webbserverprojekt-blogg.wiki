@@ -9,10 +9,15 @@ Gjort: Börjat tänka på hur min blogg ska se ut (skissen) och kollat igenom vi
 Problem: Jag har inte stött på något problem än.
 Nästa gång: Fortsätta med skissen av bloggen och börja koda.
 
-Datum:
-Gjort:
-Problem:
-Nästa gång:
+Datum: 2019-02-21
+Gjort: Började koda och gjorde klart inloggnings- och registreringsfunktionen (förrutom att allt blir nil...). Haschade också lösenorden.
+Problem: Allt blir nil.
+Nästa gång: Fortsätta koda och fixa nil-problemet
+
+Datum: 2019-02-28
+Gjort: Löste nil-problemet och har gjort en main-sida där alla blogginlägg ska finnas.
+Problem: Jag förstod inte varför allt blev nil när jag registrerade nya användare, men jag löste det till slut.
+Nästa gång: Fortsätta med main-sidan och göra en till tabell till bloggtexterna. Möjligtvis fixa lite säkerhetsfunktioner.
 
 Datum:
 Gjort:
