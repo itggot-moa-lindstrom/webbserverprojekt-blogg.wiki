@@ -19,10 +19,10 @@ Gjort: Löste nil-problemet och har gjort en main-sida där alla blogginlägg sk
 Problem: Jag förstod inte varför allt blev nil när jag registrerade nya användare, men jag löste det till slut.
 Nästa gång: Fortsätta med main-sidan och göra en till tabell till bloggtexterna. Möjligtvis fixa lite säkerhetsfunktioner.
 
-Datum:
-Gjort:
-Problem:
-Nästa gång:
+Datum:2019-02-28
+Gjort: Försökt fixa så att man kan ändra informationen på sin profil, men det har gått sådär. Det går att skriva in allt man vill ändra, men inte att uppdatera .-.
+Problem: Uppdateringen fungerar inte. Satt med detta extremt länge tills jag började koda själva bloggfunktions-koden istället för att komma vidare.
+Nästa gång: Fixa uppdaterings-felet och fortsätta med blogginläggs-funktionerna.
 
 Datum:
 Gjort:
